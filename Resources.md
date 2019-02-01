@@ -1,2 +1,2 @@
 1. Good and pretty simple resource for learning .NET - https://metanit.com/sharp/tutorial/
-2. Video cources - https://www.youtube.com/watch?v=y1OXLBDZT7k&list=PLL-k0Ff5RfqXGhAooRkUpzMLd6_Fpr13I&index=1
+2. Video cources (Metanit based) - https://www.youtube.com/watch?v=y1OXLBDZT7k&list=PLL-k0Ff5RfqXGhAooRkUpzMLd6_Fpr13I&index=1
